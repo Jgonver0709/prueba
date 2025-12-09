@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cosas</title>
+        <style>
+            div {
+                width: 50%;
+                color: white;
+                background-color: blueviolet;
+                text-align: center;
+                font-size: 35px;
+                padding: 10px;
+                border-radius: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        
+        <div>JavaScript</div>
+
+        <script>
+            let num = 0;
+
+            num = 9.4;
+
+            let title = "Hola Mundo";
+            let initial = '1';
+            const fullName = `El nombre completo es: Juán Pérez`;
+
+            let booleano = true;
+            let booleano2 = false;
+
+            console.log(2 * initial);
+
+            if (initial === '1') {
+                console.log('Es igual');
+            }
+            else
+            {
+                console.log('No es igual');
+            }
+            /*
+            switch (initial) {
+                case 0:
+                    // Código para el caso 0
+                break;
+                case 1:
+                    // Código para el caso 1
+                break;
+                    //Si el caso no es 0 has esto
+                default:
+                    // Código para el caso por defecto
+            }
+            */
+            const numbers = [10, 20, 30, 40];
+            let esta2 = false;
+            /*
+            for (let i = 0; i < numbers.length && !esta2; i++) {
+                if (numbers[i] === 20) {
+                    esta2 = true;
+                }
+            }
+            */
+
+            for (let i = 0; i < numbers.length; i++) {
+                if (i % 2 === 0) {
+                    console.log(`El número ${numbers[i]} es par`);
+                } 
+            }
+            /*
+            for (let item of numbers) {
+                console.log(item);
+            }
+            */
+    </script>
+    
+    </body>
+</html>
